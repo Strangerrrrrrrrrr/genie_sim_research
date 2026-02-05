@@ -1,0 +1,15 @@
+strict digraph "" {
+	graph [rankdir=LR];
+	root_scene_98731a54 -> create_desk_7c01eb78;
+	root_scene_98731a54 -> place_random_objects_on_desk_6d4b8edd;
+	table_7be98757	[tags="['table_000', 'desk', 'table']"];
+	create_desk_7c01eb78 -> table_7be98757;
+	genie_beverage_bottle_d5c88e57	[tags="['genie_beverage_bottle_001', 'beverage', 'on desk', 'left']"];
+	place_random_objects_on_desk_6d4b8edd -> genie_beverage_bottle_d5c88e57;
+	benchmark_lemon_888b6652	[tags="['benchmark_lemon_030', 'fruit', 'on desk', 'left']"];
+	place_random_objects_on_desk_6d4b8edd -> benchmark_lemon_888b6652;
+	benchmark_pen_fcf1e533	[tags="['benchmark_pen_000', 'stationery', 'on desk', 'left']"];
+	place_random_objects_on_desk_6d4b8edd -> benchmark_pen_fcf1e533;
+	benchmark_garage_kit_881ce55f	[tags="['benchmark_garage_kit_064', 'toy', 'on desk', 'right']"];
+	place_random_objects_on_desk_6d4b8edd -> benchmark_garage_kit_881ce55f;
+}
